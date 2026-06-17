@@ -42,6 +42,10 @@ const whatsappUrl = `https://wa.me/${contact.whatsappNumber}?text=${encodeURICom
   contact.whatsappMessage,
 )}`;
 
+function publicAsset(path) {
+  return `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+}
+
 const vCard = [
   'BEGIN:VCARD',
   'VERSION:3.0',
@@ -217,9 +221,12 @@ function HomePage({ onPhotoOpen }) {
 
           <button
             className="hero-visual image-open-button min-h-[420px] rounded-[2rem] shadow-soft"
+            style={{
+              backgroundImage: `linear-gradient(145deg, rgba(21, 61, 77, 0.12), rgba(75, 169, 109, 0.08)), url("${publicAsset('CT-Recuperando-Vidas.jpeg')}")`,
+            }}
             onClick={() =>
               onPhotoOpen({
-                src: '/CT-Recuperando-Vidas.jpeg',
+                src: publicAsset('CT-Recuperando-Vidas.jpeg'),
                 alt: 'CT Recuperando Vidas',
               })
             }
@@ -360,9 +367,12 @@ function ServicesPage({ onPhotoOpen }) {
 
           <button
             className="service-hero-visual image-open-button min-h-[420px] rounded-[2rem] shadow-soft"
+            style={{
+              backgroundImage: `linear-gradient(145deg, rgba(21, 61, 77, 0.12), rgba(75, 169, 109, 0.16)), url("${publicAsset('capela.jpeg')}")`,
+            }}
             onClick={() =>
               onPhotoOpen({
-                src: '/capela.jpeg',
+                src: publicAsset('capela.jpeg'),
                 alt: 'Capela da CT Recuperando Vidas',
               })
             }
@@ -583,21 +593,22 @@ function GalleryPage({ eyebrow, title, text, items, onPhotoOpen }) {
 function PhotoPlaceholder({ title, index, onPhotoOpen }) {
   const itemTitle = typeof title === 'string' ? title : title.title;
   const itemImage = typeof title === 'string' ? null : title.image;
+  const itemImageSrc = itemImage ? publicAsset(itemImage) : null;
 
   return (
     <figure
       className={`photo-placeholder ${itemImage ? 'has-photo is-clickable' : ''}`}
-      onClick={() => itemImage && onPhotoOpen?.({ src: itemImage, alt: itemTitle })}
+      onClick={() => itemImageSrc && onPhotoOpen?.({ src: itemImageSrc, alt: itemTitle })}
       onKeyDown={(event) => {
         if (itemImage && (event.key === 'Enter' || event.key === ' ')) {
           event.preventDefault();
-          onPhotoOpen?.({ src: itemImage, alt: itemTitle });
+          onPhotoOpen?.({ src: itemImageSrc, alt: itemTitle });
         }
       }}
       role={itemImage ? 'button' : undefined}
       tabIndex={itemImage ? 0 : undefined}
     >
-      {itemImage && <img className="photo-image" src={itemImage} alt={itemTitle} loading="lazy" />}
+      {itemImageSrc && <img className="photo-image" src={itemImageSrc} alt={itemTitle} loading="lazy" />}
       <figcaption className="photo-placeholder-inner">
         <span>{String(index + 1).padStart(2, '0')}</span>
         <strong>{itemTitle}</strong>

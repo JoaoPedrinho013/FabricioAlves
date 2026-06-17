@@ -43,27 +43,27 @@ export const structure = [
 ];
 
 export const eventGallery = [
-  { title: 'Natal na comunidade', image: '/eventos/natal.jpeg' },
-  { title: 'Dia do Hot Dog', image: '/eventos/hot-dog.jpeg' },
-  { title: 'Dia do Lanche', image: '/eventos/lanche.jpeg' },
-  { title: 'Dia da Sopa', image: '/eventos/sopa.jpeg' },
-  { title: 'Almoço comunitário', image: '/eventos/almoco.jpeg' },
+  { title: 'Natal na comunidade', image: 'eventos/natal.jpeg' },
+  { title: 'Dia do Hot Dog', image: 'eventos/hot-dog.jpeg' },
+  { title: 'Dia do Lanche', image: 'eventos/lanche.jpeg' },
+  { title: 'Dia da Sopa', image: 'eventos/sopa.jpeg' },
+  { title: 'Almoço comunitário', image: 'eventos/almoco.jpeg' },
 ];
 
 export const classGallery = [
-  { title: 'Atividades em grupo', image: '/aulas/Atividades em grupo.jpeg' },
-  { title: 'Desenvolvimento pessoal', image: '/aulas/Desenvolvimento-pessoal.jpeg' },
-  { title: 'Rodas de conversa', image: '/aulas/Rodas de conversa.jpeg' },
-  { title: 'Rotina terapêutica', image: '/aulas/Rotina-terapeutica.jpeg' },
+  { title: 'Atividades em grupo', image: 'aulas/Atividades em grupo.jpeg' },
+  { title: 'Desenvolvimento pessoal', image: 'aulas/Desenvolvimento-pessoal.jpeg' },
+  { title: 'Rodas de conversa', image: 'aulas/Rodas de conversa.jpeg' },
+  { title: 'Rotina terapêutica', image: 'aulas/Rotina-terapeutica.jpeg' },
 ];
 
 export const structureGallery = [
-  { title: 'Café da manhã', image: '/home/cafe-manha.jpeg' },
-  { title: 'Dormitórios', image: '/home/dormitorios.jpeg' },
-  { title: 'Refeitório', image: '/home/refeitorio.jpeg' },
-  { title: 'Piscina', image: '/home/piscina.jpeg' },
-  { title: 'Capela', image: '/home/capela.jpeg' },
-  { title: 'Área de lazer', image: '/home/lazer.jpeg' },
+  { title: 'Café da manhã', image: 'home/cafe-manha.jpeg' },
+  { title: 'Dormitórios', image: 'home/dormitorios.jpeg' },
+  { title: 'Refeitório', image: 'home/refeitorio.jpeg' },
+  { title: 'Piscina', image: 'home/piscina.jpeg' },
+  { title: 'Capela', image: 'home/capela.jpeg' },
+  { title: 'Área de lazer', image: 'home/lazer.jpeg' },
 ];
 
 export const galleryPages = {

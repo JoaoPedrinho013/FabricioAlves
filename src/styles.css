@@ -40,9 +40,6 @@ a {
   align-items: flex-end;
   justify-content: flex-start;
   overflow: hidden;
-  background:
-    linear-gradient(145deg, rgba(21, 61, 77, 0.12), rgba(75, 169, 109, 0.08)),
-    url("/CT-Recuperando-Vidas.jpeg");
   background-position: center;
   background-size: cover;
 }
@@ -53,9 +50,6 @@ a {
   align-items: flex-end;
   justify-content: flex-start;
   overflow: hidden;
-  background:
-    linear-gradient(145deg, rgba(21, 61, 77, 0.12), rgba(75, 169, 109, 0.16)),
-    url("/capela.jpeg");
   background-position: center;
   background-size: cover;
 }
